@@ -4,6 +4,7 @@ export const importList = [
     'fileUpload',
     'fileProcess',
     'results',
+    'privacy',
 ]
 
 export const stateNames = [
@@ -27,6 +28,10 @@ export const stateNames = [
         name: 'results',
         status: 'results',
     },//all states after this are manually opened using window.nextState({ stateNames object })
+    {
+        name: 'privacy',
+        status: 'intro',
+    },
 ];
 
 export const defaultState = {
