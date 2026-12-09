@@ -22,7 +22,7 @@ See [THIRD-PARTY-LICENSES](./THIRD-PARTY-LICENSES.md) for third-party license no
 
 ## License
 
-This project is licensed under the Mozilla Public License 2.0 (MPL-2.0).
+This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
 
 You are free to use, modify, and distribute this software in accordance with its licence terms.
 
